@@ -1,0 +1,11 @@
+.toolbar-wrapper {
+   display: flex;
+   align-items: center;
+   margin-bottom: 24px;
+   column-gap: 24px;
+}
+.toolbar-buttons {
+   display: flex;
+   align-items: center;
+   column-gap: 12px;
+}

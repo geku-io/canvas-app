@@ -1,0 +1,24 @@
+.slider {
+   display: flex;
+   align-items: center;
+   column-gap: 6px;
+}
+
+.slider-field {
+   appearance: none;
+   border: none;
+   outline: none;
+   margin: 0px;
+   padding: 0px;
+   flex-shrink: 1;
+   display: inline-block;
+   box-sizing: border-box;
+   width: 16px;
+   font-size: 18px;
+}
+
+.slider-field::-webkit-inner-spin-button,
+&::-webkit-outer-spin-button {
+   -webkit-appearance: none;
+   margin: 0;
+}

@@ -1,0 +1,15 @@
+.btn {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: black;
+   border-radius: 8px;
+   padding: 6px;
+   border: none;
+   cursor: pointer;
+   background-color: transparent;
+}
+
+.btn._active {
+   background-color: #e0e0e0;
+}
